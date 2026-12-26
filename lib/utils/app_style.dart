@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 앱 전반의 색상을 한곳에 모아둔다.
 ///
